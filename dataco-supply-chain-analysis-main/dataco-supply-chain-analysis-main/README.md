@@ -34,14 +34,3 @@ dataco-supply-chain-analysis/
 - Source: [Mendeley Data](https://data.mendeley.com/datasets/8gx2fvg2k6/5)
 - ~180,519 records | 53 columns | 2015–2018
 
-## Setup Instructions
-
-Coming soon.
-
-## Key Findings
-
-Coming soon.
-
-## Author
-
-Himani Dadem | [LinkedIn](https://www.linkedin.com/in/himani-dadem/) | [GitHub](https://github.com/himanidadem)
